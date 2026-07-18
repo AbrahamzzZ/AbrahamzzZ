@@ -9,12 +9,11 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
 
-Soy estudiante de Ingeniería de Software con más de 3 años de experiencia en el aprendizaje y desarrollo de aplicaciones.
-Me apasiona el diseño y construcción de sistemas ágiles, intuitivos y fáciles de usar, siempre con un enfoque en la experiencia del usuario.
+Soy Desarrollador Full Stack y estudiante de Ingeniería de Software. Me desempeño profesionalmente desarrollando aplicaciones, mientras continúo fortaleciendo los conocimientos adquiridos durante mi formación universitaria.
 
-Mi objetivo es crear soluciones funcionales, sencillas y atractivas, combinando lo técnico con lo visual, para aportar valor real a los proyectos en los que participo.
+Me apasiona diseñar y construir soluciones ágiles, intuitivas y fáciles de usar, con un enfoque en la experiencia del usuario y en el desarrollo de software de calidad.
 
-Actualmente estoy profundizando en tecnologías como .NET, Angular, SQL Server y Docker, y me gusta trabajar tanto en aplicaciones de escritorio como en proyectos web con buenas prácticas de arquitectura y escalabilidad.
+Actualmente trabajo con tecnologías como .NET, React, Angular, SQL Server y Docker, participando en el desarrollo y mantenimiento de aplicaciones web. Disfruto aprender nuevas tecnologías y aplicar buenas prácticas de arquitectura, código limpio y escalabilidad para crear soluciones que aporten valor.
 
 # Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hermanosfarfan@gmail.com) 

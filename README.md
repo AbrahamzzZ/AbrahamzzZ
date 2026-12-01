@@ -1,61 +1,62 @@
 <div align="center">
-   <img width=100% src=https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&reversal=true />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&reversal=true&section=header" />
+
+  <h1>Hola, soy Abraham Farfán</h1>
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&center=true&vCenter=true&width=600&lines=Desarrollador+Full+Stack;.NET+%7C+Angular+%7C+React+%7C+SQL+Server;Estudiante+de+Ingenier%C3%ADa+de+Software" alt="Typing SVG" />
+
+  <br><br>
+
+  <a href="mailto:hermanosfarfan@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/TU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </div>
 
-<h3 align="center">
-  Hi, I'm Abraham Farfan
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h3>
+---
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
+## Sobre mí
 
-Soy Desarrollador Full Stack y estudiante de Ingeniería de Software. Me desempeño profesionalmente desarrollando aplicaciones, mientras continúo fortaleciendo los conocimientos adquiridos durante mi formación universitaria.
+Desarrollador Full Stack y estudiante de Ingeniería de Software. Desarrollo y mantengo aplicaciones web, con foco en la experiencia del usuario y en software de calidad.
 
-Me apasiona diseñar y construir soluciones ágiles, intuitivas y fáciles de usar, con un enfoque en la experiencia del usuario y en el desarrollo de software de calidad.
+- Trabajo con **.NET, Node.js, Angular, React, SQL Server y Docker**
+- Aplico buenas prácticas de **arquitectura, código limpio y escalabilidad**
+- Me gusta construir soluciones **ágiles, intuitivas y fáciles de usar**
+- Siempre aprendiendo nuevas tecnologías
+- Escríbeme a **hermanosfarfan@gmail.com**
 
-Actualmente trabajo con tecnologías como .NET, React, Angular, SQL Server y Docker, participando en el desarrollo y mantenimiento de aplicaciones web. Disfruto aprender nuevas tecnologías y aplicar buenas prácticas de arquitectura, código limpio y escalabilidad para crear soluciones que aporten valor.
+## Tecnologías
 
-# Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hermanosfarfan@gmail.com) 
+**Backend**<br>
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 
-# Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
+**Frontend**<br>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
-# GitHub Stats
+**Bases de datos**<br>
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Herramientas**<br>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+## Estadísticas
+
 <div align="center">
-
-  <!-- Stats generales -->
-  <img src="https://github-readme-stats.vercel.app/api?username=AbrahamzzZ&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AbrahamzzZ&theme=tokyonight" alt="Resumen del perfil" />
+  <br>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AbrahamzzZ&theme=tokyonight" alt="Estadísticas" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AbrahamzzZ&theme=tokyonight" alt="Lenguajes con más commits" />
   <br><br>
-
-  <!-- Streak stats -->
-  <img src="https://nirzak-streak-stats.vercel.app/?user=AbrahamzzZ&theme=dark&hide_border=false" alt="GitHub Streak Stats" />
-  <br><br>
-
-  <!-- Lenguajes más usados -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbrahamzzZ&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
-
+  <img width="100%" src="https://github.com/user-attachments/assets/992d7b49-d12a-405e-bfd8-493259232b65" alt="Contribuciones" />
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
-
-<div align="center">
-
-  # 🚀 Top Contributed Repo
-
-  <img src="https://github-contributor-stats.vercel.app/api?username=AbrahamzzZ&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Top Contributed Repo" />
-
-  <br><br>
-
-  ![github-user-contribution](https://github.com/user-attachments/assets/992d7b49-d12a-405e-bfd8-493259232b65)
-  
-  <br><br>
-
-  [![](https://visitcount.itsvg.in/api?id=AbrahamzzZ&icon=0&color=0)](https://visitcount.itsvg.in)
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&section=footer" />

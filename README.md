@@ -56,7 +56,11 @@ Desarrollador Full Stack y estudiante de Ingeniería de Software. Desarrollo y m
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AbrahamzzZ&theme=tokyonight" alt="Estadísticas" />
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AbrahamzzZ&theme=tokyonight" alt="Lenguajes con más commits" />
   <br><br>
-  <img width="100%" src="https://github.com/user-attachments/assets/992d7b49-d12a-405e-bfd8-493259232b65" alt="Contribuciones" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbrahamzzZ/AbrahamzzZ/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbrahamzzZ/AbrahamzzZ/output/github-snake.svg" />
+    <img width="100%" alt="Serpiente de contribuciones" src="https://raw.githubusercontent.com/AbrahamzzZ/AbrahamzzZ/output/github-snake.svg" />
+  </picture>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&section=footer" />
